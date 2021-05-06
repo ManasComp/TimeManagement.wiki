@@ -5,9 +5,12 @@
 * If you would like to refresh data, click to hamburger menu and select "refresh data". The process of downloading and storage will be processed again. Remember that the using of the app and all eventual crashes has been monitored by Microsoft Appcenter to get a better analytics results.
 * After logging out the data will be removed from your phone.
 * There is also a window with calculater for basic operations. But has an advantage to the others, you are nearly unable to write wrong input in it. It also supports an multiplication advantage.
-* ![login](https://i.ibb.co/1rCNLjh/Screenshot-20210506-160311-com-Manas-timemanagement.jpg)
-* ![MainPage](https://i.ibb.co/wQmJGk1/Screenshot-20210506-160413-com-Manas-timemanagement.jpg)
-* ![Shell](https://i.ibb.co/zV1p71h/1-Screenshot-20210506-164732-com-Manas-timemanagement.jpg)
-* ![LogOut](https://i.ibb.co/h2Z9MzD/Screenshot-20210506-160438-com-Manas-timemanagement.jpg)
-* ![About](https://i.ibb.co/R6r3VR2/2-Screenshot-20210506-164728-com-Manas-timemanagement.jpg)
-* ![About](https://i.ibb.co/K7NByR2/Screenshot-20210506-160450-com-Manas-timemanagement.jpg)
+
+***
+
+![login](https://i.ibb.co/1rCNLjh/Screenshot-20210506-160311-com-Manas-timemanagement.jpg)
+![MainPage](https://i.ibb.co/wQmJGk1/Screenshot-20210506-160413-com-Manas-timemanagement.jpg)
+![Shell](https://i.ibb.co/zV1p71h/1-Screenshot-20210506-164732-com-Manas-timemanagement.jpg)
+![LogOut](https://i.ibb.co/h2Z9MzD/Screenshot-20210506-160438-com-Manas-timemanagement.jpg)
+![About](https://i.ibb.co/R6r3VR2/2-Screenshot-20210506-164728-com-Manas-timemanagement.jpg)
+![About](https://i.ibb.co/K7NByR2/Screenshot-20210506-160450-com-Manas-timemanagement.jpg)
